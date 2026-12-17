@@ -46,7 +46,8 @@ The final forecast is a demonstration, as actual consumption data for this date 
 ├── app.py          # Streamlit application
 ├── requirements.txt
 ├── .gitignore
-└── README.md```
+└── README.md
+```
 
 ## How to Run
 
